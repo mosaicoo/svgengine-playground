@@ -70,3 +70,7 @@ CI is in [`.github/workflows`](.github/workflows):
 GitHub Pages serves the app as a static SPA. Because client-side routing is
 used, `build:pages` copies `index.html` to `404.html` so deep links (and the
 `?embed=1` iframe) resolve after a hard refresh.
+
+## License
+
+[MIT](LICENSE) — Copyright (c) 2026 Mosaicoo.

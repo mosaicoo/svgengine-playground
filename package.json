@@ -1,11 +1,12 @@
 {
   "name": "svgengine-playground",
   "version": "0.3.0",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "build:pages": "ng build --base-href /svgengine-playground/ && node -e \"require('fs').copyFileSync('dist/svgengine-playground/browser/index.html','dist/svgengine-playground/browser/404.html')\"",
+    "build:pages": "ng build --base-href /svgengine-playground/ && node -e \"const f=require('fs');const o='dist/svgengine-playground/';f.copyFileSync(o+'browser/index.html',o+'browser/404.html');if(f.existsSync(o+'3rdpartylicenses.txt'))f.copyFileSync(o+'3rdpartylicenses.txt',o+'browser/3rdpartylicenses.txt')\"",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
